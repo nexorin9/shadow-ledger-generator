@@ -1,0 +1,94 @@
+{
+  "version": "1.0",
+  "description": "医院科室编码与医保系统的对照关系配置",
+  "departments": [
+    {
+      "dept_code": "D001",
+      "dept_name": "心内科",
+      "insurance_dept_code": "101",
+      "insurance_dept_name": "心血管内科",
+      "mapping_status": "有效",
+      "effective_date": "2024-01-01"
+    },
+    {
+      "dept_code": "D002",
+      "dept_name": "神经内科",
+      "insurance_dept_code": "102",
+      "insurance_dept_name": "神经内科",
+      "mapping_status": "有效",
+      "effective_date": "2024-01-01"
+    },
+    {
+      "dept_code": "D003",
+      "dept_name": "骨科",
+      "insurance_dept_code": "201",
+      "insurance_dept_name": "骨科",
+      "mapping_status": "有效",
+      "effective_date": "2024-01-01"
+    },
+    {
+      "dept_code": "D004",
+      "dept_name": "普外科",
+      "insurance_dept_code": "202",
+      "insurance_dept_name": "普通外科",
+      "mapping_status": "有效",
+      "effective_date": "2024-01-01"
+    },
+    {
+      "dept_code": "D005",
+      "dept_name": "ICU",
+      "insurance_dept_code": "301",
+      "insurance_dept_name": "重症医学科",
+      "mapping_status": "有效",
+      "effective_date": "2024-01-01"
+    },
+    {
+      "dept_code": "D006",
+      "dept_name": "呼吸内科",
+      "insurance_dept_code": "103",
+      "insurance_dept_name": "呼吸内科",
+      "mapping_status": "未确认",
+      "effective_date": "2024-06-01",
+      "remark": "待医保部门确认"
+    },
+    {
+      "dept_code": "D007",
+      "dept_name": "消化内科",
+      "insurance_dept_code": "104",
+      "insurance_dept_name": "消化内科",
+      "mapping_status": "已失效",
+      "effective_date": "2023-01-01",
+      "expired_date": "2024-12-31",
+      "remark": "已合并至其他科室"
+    },
+    {
+      "dept_code": "D008",
+      "dept_name": "肿瘤科",
+      "insurance_dept_code": "401",
+      "insurance_dept_name": "肿瘤科",
+      "mapping_status": "有效",
+      "effective_date": "2024-01-01"
+    },
+    {
+      "dept_code": "D009",
+      "dept_name": "儿科",
+      "insurance_dept_code": "501",
+      "insurance_dept_name": "小儿内科",
+      "mapping_status": "有效",
+      "effective_date": "2024-01-01"
+    },
+    {
+      "dept_code": "D010",
+      "dept_name": "产科",
+      "insurance_dept_code": "502",
+      "insurance_dept_name": "产科",
+      "mapping_status": "有效",
+      "effective_date": "2024-01-01"
+    }
+  ],
+  "mapping_rules": {
+    "strict_mode": false,
+    "auto_create_reverse_mapping": true,
+    "fallback_when_unmapped": "skip"
+  }
+}

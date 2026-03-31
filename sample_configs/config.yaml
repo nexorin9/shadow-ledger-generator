@@ -1,0 +1,43 @@
+# 医保对账 Shadow Ledger 生成器 - 配置文件
+# 此文件用于配置真实数据源路径
+
+# 数据文件路径
+data:
+  hospital_charges: "data/hospital_charges.csv"
+  insurance_return: "data/insurance_platform_return.csv"
+  code_mapping: "data/code_mapping.csv"
+  settlement_history: "data/settlement_history.csv"
+
+# 编码映射规则配置
+mapping:
+  # 编码映射状态过滤：有效/未确认/已失效/全部
+  status_filter: "all"
+  # 是否自动处理未映射编码
+  auto_handle_unmapped: true
+  # 未映射编码的默认处理方式：skip（跳过）/ use_original（使用原编码）/ fallback（使用备用映射）
+  unmapped_strategy: "use_original"
+
+# 反向推理引擎配置
+engine:
+  # 历史数据基准窗口（最近N条记录）
+  history_window: 500
+  # 金额差异阈值（百分比），超过此阈值标记为异常
+  amount_diff_threshold: 0.05
+  # 是否启用严格的编码映射检查
+  strict_mapping_check: true
+
+# 报告输出配置
+output:
+  # 默认输出格式：cli / json / html
+  default_format: "cli"
+  # HTML 报告模板路径
+  html_template: "templates/report_template.html"
+  # JSON 导出缩进
+  json_indent: 2
+
+# 日志配置
+logging:
+  level: "INFO"  # DEBUG / INFO / WARNING / ERROR
+  output_path: "logs/shadow_ledger.log"
+  # 是否输出到控制台
+  console_output: true
